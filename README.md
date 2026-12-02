@@ -25,13 +25,12 @@ The steps for using Appose are:
 
 ## Goals
 
-Python, Java, and JavaScript, working in harmony, side by side.
+Python, Java, and Julia, working in harmony, side by side.
 Separate processes, shared memory, minimal dependencies.
 
 1. Construct an environment. E.g.:
    * Java with dependencies from Maven.
    * Python with dependencies from conda-forge.
-   * JavaScript/Node.js with dependencies from NPM (**planned**).
 
 2. Invoke routines in that environment:
    * Routines are run in a separate process.
@@ -47,6 +46,8 @@ in each implementation's README:
 
 * [Java](https://github.com/apposed/appose-java#examples)
 * [Python](https://github.com/apposed/appose-python#examples)
+* [Julia](https://github.com/apposed/Appose.jl#examples) (**experimental**:
+  not yet formally released, but ready for initial testing and feedback)
 
 ## Workers
 
@@ -57,7 +58,9 @@ with a worker via its associated *service*.
 Appose comes with built-in support for two worker implementations:
 `python_worker` to run Python scripts, and `GroovyWorker` to run Groovy
 scripts. These workers can be created easily by invoking the environment
-object's `python()` and `groovy()` methods respectively.
+object's `python()` and `groovy()` methods respectively. The experimental
+Julia implementation additionally provides `julia_worker()` to run Julia
+scripts.
 
 But Appose is compatible with any program that abides by the
 *Appose worker process contract*:

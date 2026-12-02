@@ -234,7 +234,7 @@
             Appose was built to enable <span class="highlight-text">easy execution of Python-based deep learning from Java without copying tensors</span>. But its utility extends far beyond that.
           </p>
           <p>
-            The problem: You need to use code written in another language (Python for ML, Java for image processing, Node.js for web services), but copying large arrays between processes is slow and memory-intensive.
+            The problem: You need to use code written in another language (Python for ML, Java for image processing, Julia for scientific computing), but copying large arrays between processes is slow and memory-intensive.
           </p>
           <p>
             The solution: Appose lets multiple language runtimes cooperate seamlessly with zero-copy shared memory access. Build an environment with the dependencies you need, spawn workers, and execute routines with minimal overhead.
@@ -285,22 +285,20 @@
           <div class="card">
             <div class="card-body">
               <h5 class="card-title"><span class="fab fa-python"></span> Python</h5>
-              <p class="card-text">Call Java code or Node.js functions from Python. Build Python and conda environments.</p>
+              <p class="card-text">Call Java code from Python. Build Python and conda environments.</p>
               <a href="https://github.com/apposed/appose-python" class="btn btn-sm btn-primary">Learn More</a>
             </div>
           </div>
         </div>
-        <!--
         <div class="col-md-4 mb-4">
           <div class="card">
             <div class="card-body">
-              <h5 class="card-title"><span class="fab fa-js"></span> JavaScript</h5>
-              <p class="card-text">Maybe someday: Node.js implementation. Interop with Java and Python workers.</p>
-              <a href="https://github.com/apposed/appose" class="btn btn-sm btn-secondary" disabled>Coming Soon</a>
+              <h5 class="card-title"><span class="fas fa-flask"></span> Julia <span class="badge bg-warning text-dark align-middle">Experimental</span></h5>
+              <p class="card-text">Call Python from Julia, or run Julia scripts as a worker for any language. Not yet formally released, but ready for initial testing and feedback.</p>
+              <a href="https://github.com/apposed/Appose.jl" class="btn btn-sm btn-primary">Learn More</a>
             </div>
           </div>
         </div>
-        -->
       </div>
     </div>
   </div>
